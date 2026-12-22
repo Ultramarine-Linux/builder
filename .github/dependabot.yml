@@ -7,30 +7,7 @@ updates:
     groups:
       actions:
         patterns: ["*"]
-
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    target-branch: "um45"
-    schedule:
-      interval: "weekly"
-    groups:
-      actions:
-        patterns: ["*"]
-      
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    target-branch: "um44"
-    schedule:
-      interval: "weekly"
-    groups:
-      actions:
-        patterns: ["*"]
-
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    target-branch: "um43"
-    schedule:
-      interval: "weekly"
-    groups:
-      actions:
-        patterns: ["*"]
+    labels:
+      - "sync-um45"
+      - "sync-um44"
+      - "sync-um43"
