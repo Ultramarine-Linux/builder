@@ -11,3 +11,5 @@ updates:
       - "sync-um45"
       - "sync-um44"
       - "sync-um43"
+    assignees:
+      - "GildedRoach"
